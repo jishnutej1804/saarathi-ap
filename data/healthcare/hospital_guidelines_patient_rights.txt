@@ -1,0 +1,32 @@
+Title: Public Hospital Guidelines, Referral System and Patient Rights
+Domain: healthcare
+Department: Health Medical and Family Welfare Department, Andhra Pradesh; Charter of Patients' Rights (NHRC / MoHFW)
+Source: Adapted from public MoHFW Charter of Patients' Rights and AP health system information. Sample knowledge base for demonstration.
+Effective-Date: 2024-01-01
+---
+## Levels of public health care
+Village Health Clinic (YSR / Village Health Clinics) and Sub-Centre: ANM and Mid-Level Health Provider for basic care, immunisation and screening.
+Primary Health Centre (PHC): outpatient care, basic lab tests, normal deliveries, and the Family Doctor programme visits to villages.
+Community Health Centre (CHC) and Area Hospital: specialist care in medicine, surgery, gynaecology and paediatrics.
+District Hospital and Government General Hospital (Teaching Hospital): advanced and emergency care, intensive care and super-specialty services.
+Patients should go first to the PHC or Village Health Clinic. The doctor refers serious cases to higher centres with a referral slip.
+
+## Emergency numbers
+108: free emergency ambulance for accidents, pregnancy emergencies and serious illness.
+102: free transport for pregnant women and infants.
+104: health information and helpline.
+14416: Tele-MANAS mental health helpline.
+
+## What to bring to a hospital
+Aadhaar card, rice card or Vaidya Seva card, previous prescriptions and test reports, list of current medicines, and the referral slip if referred from a PHC.
+
+## Patients' rights
+Right to information about the illness, treatment and expected costs.
+Right to records and reports, including a copy of case papers and the discharge summary.
+Right to emergency medical care without demanding advance payment.
+Right to informed consent before surgery or high-risk procedures.
+Right to privacy, confidentiality and dignity, and right to a second opinion.
+Right to non-discrimination on the basis of illness including HIV status, religion, caste, gender or age.
+
+## Free medicines and diagnostics
+Essential medicines and a set of diagnostic tests are free in all government hospitals under the Free Drugs and Free Diagnostics initiatives of the National Health Mission.

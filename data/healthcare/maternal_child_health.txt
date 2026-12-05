@@ -1,0 +1,30 @@
+Title: Maternal and Child Health - Pregnancy Care and Immunisation Guide
+Domain: healthcare
+Department: Health Medical and Family Welfare Department, Andhra Pradesh (based on MoHFW / NHM guidelines)
+Source: Adapted from public NHM and MoHFW material. Sample knowledge base for demonstration.
+Effective-Date: 2024-04-01
+---
+## Antenatal care
+Every pregnant woman should register her pregnancy with the ANM or ASHA worker within the first 12 weeks.
+A minimum of 4 antenatal check-ups (ANC) is recommended, with at least one check-up by a doctor. Check-ups include weight, blood pressure, haemoglobin test, urine test, blood sugar test, HIV and syphilis screening, and ultrasound.
+Pregnant women receive Iron and Folic Acid (IFA) tablets daily from the fourth month for at least 180 days, calcium tablets, and two doses of Td (tetanus-diphtheria) vaccine.
+Free check-ups by specialist doctors are provided on the 9th of every month under the Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA).
+
+## Danger signs in pregnancy
+Go to the hospital immediately in case of: bleeding from the vagina, severe headache with blurred vision, fits (convulsions), high fever, severe abdominal pain, swelling of face and hands, reduced movements of the baby, or leaking of water. Call 108 for emergency transport.
+
+## Institutional delivery and transport
+Delivery in a government hospital is free, including medicines, tests, food and blood under Janani Shishu Suraksha Karyakram (JSSK).
+Eligible mothers receive cash assistance under Janani Suraksha Yojana (JSY) for institutional delivery.
+After delivery, mother and newborn are dropped home free of cost by the Talli Bidda Express vehicle service.
+
+## Immunisation schedule for children (key doses)
+At birth: BCG, OPV-0, Hepatitis B birth dose.
+At 6, 10 and 14 weeks: OPV, Pentavalent, Rotavirus vaccine; PCV and fractional IPV at selected visits.
+At 9 to 12 months: Measles-Rubella (MR) first dose, JE where applicable, and Vitamin A.
+At 16 to 24 months: MR second dose, DPT booster-1, OPV booster.
+At 5 to 6 years: DPT booster-2. At 10 and 16 years: Td vaccine.
+All vaccines in the national schedule are free at Anganwadi centres, Village Health Clinics and government hospitals.
+
+## Breastfeeding
+Start breastfeeding within one hour of birth. Give only breast milk for the first 6 months - no water, honey or other feeds. Start complementary food at 6 months and continue breastfeeding up to 2 years.

@@ -1,0 +1,356 @@
+{
+  "_note": "Machine-readable eligibility rules distilled from the governance documents. Each rule cites the clause it came from. Sample rules for demonstration.",
+  "six_step": {
+    "source": "common_eligibility_and_services.txt",
+    "section": "Six-step validation",
+    "all": [
+      {
+        "any": [
+          {
+            "all": [
+              {
+                "field": "area",
+                "op": "==",
+                "value": "rural"
+              },
+              {
+                "field": "monthly_household_income",
+                "op": "<",
+                "value": 10000
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "field": "area",
+                "op": "==",
+                "value": "urban"
+              },
+              {
+                "field": "monthly_household_income",
+                "op": "<",
+                "value": 12000
+              }
+            ]
+          }
+        ],
+        "why": "Household income below Rs 10,000/month (rural) or Rs 12,000/month (urban)"
+      },
+      {
+        "field": "wet_land_acres",
+        "op": "<",
+        "value": 3,
+        "why": "Less than 3 acres of wet land"
+      },
+      {
+        "field": "dry_land_acres",
+        "op": "<",
+        "value": 10,
+        "why": "Less than 10 acres of dry land"
+      },
+      {
+        "field": "monthly_electricity_units",
+        "op": "<",
+        "value": 300,
+        "why": "Electricity use below 300 units/month"
+      },
+      {
+        "field": "owns_four_wheeler",
+        "op": "==",
+        "value": false,
+        "why": "No private four-wheeler in household"
+      },
+      {
+        "field": "govt_employee_in_family",
+        "op": "==",
+        "value": false,
+        "why": "No government employee / pensioner in household"
+      },
+      {
+        "field": "income_tax_payee_in_family",
+        "op": "==",
+        "value": false,
+        "why": "No income tax payee in household"
+      }
+    ]
+  },
+  "schemes": [
+    {
+      "id": "ntr_old_age",
+      "name": "NTR Bharosa - Old Age Pension",
+      "domain": "governance",
+      "benefit_annual": 48000,
+      "benefit_text": "Rs 4,000 per month",
+      "source": "ntr_bharosa_pensions.txt",
+      "section": "Eligibility",
+      "six_step": true,
+      "all": [
+        {
+          "any": [
+            {
+              "field": "age",
+              "op": ">=",
+              "value": 60
+            },
+            {
+              "all": [
+                {
+                  "field": "age",
+                  "op": ">=",
+                  "value": 50
+                },
+                {
+                  "field": "occupation",
+                  "op": "in",
+                  "value": [
+                    "weaver",
+                    "fisherman",
+                    "toddy_tapper"
+                  ]
+                }
+              ]
+            }
+          ],
+          "why": "Age 60+ (50+ for weavers, fishermen, toddy tappers)"
+        }
+      ],
+      "apply": "Apply at Village/Ward Secretariat with Aadhaar, rice card, bank passbook and age proof.",
+      "exclusive_group": "ntr_pension"
+    },
+    {
+      "id": "ntr_widow",
+      "name": "NTR Bharosa - Widow Pension",
+      "domain": "governance",
+      "benefit_annual": 48000,
+      "benefit_text": "Rs 4,000 per month",
+      "source": "ntr_bharosa_pensions.txt",
+      "section": "Eligibility",
+      "six_step": true,
+      "all": [
+        {
+          "field": "is_widow",
+          "op": "==",
+          "value": true,
+          "why": "Applicant is a widow"
+        },
+        {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "why": "Age 18 years or above"
+        }
+      ],
+      "apply": "Apply at Village/Ward Secretariat with spouse's death certificate, Aadhaar and rice card.",
+      "exclusive_group": "ntr_pension"
+    },
+    {
+      "id": "ntr_disability",
+      "name": "NTR Bharosa - Disability Pension",
+      "domain": "governance",
+      "benefit_annual": 72000,
+      "benefit_text": "Rs 6,000 per month",
+      "source": "ntr_bharosa_pensions.txt",
+      "section": "Pension amounts",
+      "six_step": true,
+      "all": [
+        {
+          "field": "disability_percent",
+          "op": ">=",
+          "value": 40,
+          "why": "SADAREM disability of 40% or more"
+        }
+      ],
+      "apply": "Apply at Village/Ward Secretariat with SADAREM certificate."
+    },
+    {
+      "id": "talliki_vandanam",
+      "name": "Talliki Vandanam",
+      "domain": "governance",
+      "benefit_annual": 15000,
+      "benefit_multiplier": "children_in_school",
+      "benefit_text": "Rs 15,000 per school-going child per year",
+      "source": "talliki_vandanam.txt",
+      "section": "Eligibility",
+      "six_step": true,
+      "all": [
+        {
+          "field": "children_in_school",
+          "op": ">=",
+          "value": 1,
+          "why": "At least one child in Class 1-12 (75% attendance needed)"
+        }
+      ],
+      "apply": "Check eligible list at the Secretariat; file grievance there if name is missing."
+    },
+    {
+      "id": "annadata_sukhibhava",
+      "name": "Annadata Sukhibhava (+ PM-KISAN)",
+      "domain": "governance",
+      "benefit_annual": 20000,
+      "benefit_text": "Rs 20,000 per year (Rs 14,000 State + Rs 6,000 PM-KISAN)",
+      "source": "annadata_sukhibhava.txt",
+      "section": "Eligibility",
+      "six_step": false,
+      "all": [
+        {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "farmer",
+            "tenant_farmer"
+          ],
+          "why": "Land-owning farmer or tenant farmer with CCRC card"
+        },
+        {
+          "field": "govt_employee_in_family",
+          "op": "==",
+          "value": false,
+          "why": "Not a government employee"
+        },
+        {
+          "field": "income_tax_payee_in_family",
+          "op": "==",
+          "value": false,
+          "why": "Not an income tax payee"
+        }
+      ],
+      "apply": "Complete e-KYC at your Rythu Seva Kendram (RSK)."
+    },
+    {
+      "id": "deepam2",
+      "name": "Deepam-2 Free LPG Cylinders",
+      "domain": "governance",
+      "benefit_annual": 2500,
+      "benefit_text": "3 free LPG cylinders per year (approx. value)",
+      "source": "deepam2_stree_shakti.txt",
+      "section": "Deepam-2 eligibility and process",
+      "six_step": false,
+      "all": [
+        {
+          "field": "has_rice_card",
+          "op": "==",
+          "value": true,
+          "why": "Household holds a rice card"
+        },
+        {
+          "field": "has_lpg_connection",
+          "op": "==",
+          "value": true,
+          "why": "Active LPG connection (in a woman member's name)"
+        }
+      ],
+      "apply": "Book cylinder as usual; amount is refunded to your bank account within 48 hours."
+    },
+    {
+      "id": "stree_shakti",
+      "name": "Stree Shakti Free Bus Travel",
+      "domain": "governance",
+      "benefit_annual": 0,
+      "benefit_text": "Free travel on APSRTC ordinary & express buses",
+      "source": "deepam2_stree_shakti.txt",
+      "section": "Stree Shakti coverage",
+      "six_step": false,
+      "all": [
+        {
+          "field": "gender",
+          "op": "in",
+          "value": [
+            "female",
+            "transgender"
+          ],
+          "why": "Woman, girl or transgender person resident in AP"
+        }
+      ],
+      "apply": "Show Aadhaar / voter ID with AP address to the conductor for a zero-fare ticket."
+    },
+    {
+      "id": "vaidya_seva",
+      "name": "Dr. NTR Vaidya Seva Health Cover",
+      "domain": "healthcare",
+      "benefit_annual": 0,
+      "benefit_text": "Cashless treatment for 3,000+ procedures in network hospitals",
+      "source": "ntr_vaidya_seva.txt",
+      "section": "Eligibility",
+      "six_step": false,
+      "all": [
+        {
+          "field": "has_rice_card",
+          "op": "==",
+          "value": true,
+          "why": "Family holds a rice card"
+        },
+        {
+          "field": "govt_employee_in_family",
+          "op": "==",
+          "value": false,
+          "why": "Govt employees use EHS instead"
+        }
+      ],
+      "apply": "At a network hospital, meet the Aarogya Mithra with rice card and Aadhaar."
+    },
+    {
+      "id": "nmms",
+      "name": "NMMS Scholarship",
+      "domain": "education",
+      "benefit_annual": 12000,
+      "benefit_text": "Rs 12,000 per year (Class 9-12), if selected in the NMMS test",
+      "source": "scholarships_student_support.txt",
+      "section": "National Means-cum-Merit Scholarship (NMMS)",
+      "six_step": false,
+      "all": [
+        {
+          "field": "student_in_class8",
+          "op": "==",
+          "value": true,
+          "why": "A child studying in Class 8 (govt/aided school)"
+        },
+        {
+          "field": "annual_family_income",
+          "op": "<=",
+          "value": 350000,
+          "why": "Family income up to Rs 3.5 lakh/year"
+        }
+      ],
+      "apply": "Register for the NMMS selection test through the school (Directorate of Govt Examinations).",
+      "conditional": true
+    },
+    {
+      "id": "fee_reimbursement",
+      "name": "Post-matric Fee Reimbursement",
+      "domain": "education",
+      "benefit_annual": 0,
+      "benefit_text": "Full tuition fee reimbursement + maintenance",
+      "source": "scholarships_student_support.txt",
+      "section": "Post-matric scholarships and fee reimbursement",
+      "six_step": false,
+      "all": [
+        {
+          "field": "post_matric_student",
+          "op": "==",
+          "value": true,
+          "why": "A family member studying Intermediate/degree/professional course"
+        },
+        {
+          "field": "category",
+          "op": "in",
+          "value": [
+            "SC",
+            "ST",
+            "BC",
+            "EWS",
+            "Minority"
+          ],
+          "why": "SC/ST/BC/EWS/Minority category"
+        },
+        {
+          "field": "annual_family_income",
+          "op": "<=",
+          "value": 250000,
+          "why": "Family income up to Rs 2.5 lakh/year"
+        }
+      ],
+      "apply": "Apply on the Jnanabhumi portal with income and caste certificates."
+    }
+  ]
+}

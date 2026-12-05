@@ -1,0 +1,31 @@
+Title: Class 10 Biology - Life Processes: Nutrition and Photosynthesis
+Domain: education
+Department: SCERT Andhra Pradesh (aligned to NCERT Class 10 Science)
+Source: Teacher-prepared study notes aligned to NCERT Class 10 Science, Chapter Life Processes. Sample knowledge base for demonstration.
+Effective-Date: 2025-06-01
+---
+## Life processes
+Life processes are the basic functions performed by living organisms to maintain life. They include nutrition, respiration, transportation and excretion.
+
+## Autotrophic nutrition
+Autotrophs are organisms that make their own food from simple substances. Green plants are autotrophs. They make food by photosynthesis.
+
+## Photosynthesis
+Photosynthesis is the process by which green plants use sunlight, carbon dioxide and water to make carbohydrates (glucose), releasing oxygen.
+Balanced equation: 6CO2 + 12H2O -> C6H12O6 + 6O2 + 6H2O, in the presence of sunlight and chlorophyll.
+Photosynthesis takes place mainly in the chloroplasts of leaf cells. Chloroplasts contain the green pigment chlorophyll, which absorbs light energy.
+
+## Steps of photosynthesis
+1. Absorption of light energy by chlorophyll.
+2. Conversion of light energy to chemical energy and splitting (photolysis) of water molecules into hydrogen and oxygen.
+3. Reduction of carbon dioxide to carbohydrates.
+These steps need not happen one after the other immediately. Desert plants take in carbon dioxide at night and store it as an intermediate, and use it during the day.
+
+## Stomata
+Stomata are tiny pores present on the surface of leaves. Gas exchange (carbon dioxide in, oxygen out) takes place through stomata. Guard cells control the opening and closing of stomata. Stomata close when the plant needs to conserve water.
+
+## Activity: starch test
+Take a potted plant with variegated leaves (green and white patches). Keep it in darkness for three days to destarch it, then in sunlight for six hours. Boil a leaf in alcohol to remove chlorophyll and add iodine solution. Only the parts that were green turn blue-black, showing that chlorophyll is necessary for photosynthesis.
+
+## Heterotrophic nutrition
+Organisms that cannot make their own food are heterotrophs. Types include holozoic nutrition (humans, amoeba), saprophytic nutrition (fungi) and parasitic nutrition (cuscuta, tapeworm).

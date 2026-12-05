@@ -1,0 +1,9 @@
+streamlit>=1.38
+langchain-text-splitters>=0.3
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+numpy>=1.26
+scikit-learn>=1.4
+pypdf>=4.0
+reportlab>=4.0
+pytest>=8.0

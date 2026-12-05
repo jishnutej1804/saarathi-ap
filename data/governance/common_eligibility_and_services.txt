@@ -1,0 +1,27 @@
+Title: Common Eligibility Criteria (Six-Step Validation) and Citizen Service Channels
+Domain: governance
+Department: GSWS (Grama-Ward Sachivalayam) Department, Government of Andhra Pradesh
+Source: Compiled from public GSWS guidelines. Sample knowledge base for demonstration.
+Effective-Date: 2025-01-01
+---
+## Six-step validation
+Most welfare schemes in Andhra Pradesh use a common six-step validation to decide whether a household is eligible.
+1. Income: total household income must be below Rs 10,000 per month in rural areas and below Rs 12,000 per month in urban areas.
+2. Land: the household must own less than 3 acres of wet land, or less than 10 acres of dry land, or less than 10 acres of wet and dry land put together.
+3. Electricity: average monthly electricity consumption must be below 300 units, calculated over the last 12 months.
+4. Four-wheeler: no member of the household should own a four-wheeler. Taxis, tractors and autos used for livelihood are exempted.
+5. Government employee: no member of the household should be a government employee or a government pensioner. Sanitation workers are exempted.
+6. Income tax: no member of the household should be an income tax payee.
+In urban areas, households owning property of more than 1,000 square feet of built-up area are not eligible.
+
+## Village and Ward Secretariats
+More than 15,000 Village and Ward Secretariats deliver over 500 government services close to citizens. Each Secretariat has functionaries such as the Welfare and Education Assistant, Digital Assistant, ANM, Village Agriculture Assistant and Mahila Police. Citizens can apply for certificates (income, caste, residence), rice cards, pensions and scheme benefits at the Secretariat.
+
+## Mana Mitra WhatsApp governance
+Mana Mitra is the WhatsApp governance service of the Government of Andhra Pradesh, launched in January 2025. Citizens can send "Hi" to 95523 00009 to access hundreds of services including certificates, bill payments, temple bookings, APSRTC tickets, and status of applications, without visiting an office.
+
+## Grievance redressal
+The Public Grievance Redressal System (PGRS), also known as Meekosam, accepts complaints online, at Secretariats, and at district collectorate grievance days held every Monday. Each grievance receives a reference number and is tracked until closure. The citizen can rate the resolution.
+
+## Rice card
+The rice card (household card) is the basic identity document for most welfare schemes. Applications for a new rice card, adding members, or splitting a card are made at the Village or Ward Secretariat.

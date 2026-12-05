@@ -1,0 +1,27 @@
+Title: Class 10 Mathematics - Quadratic Equations
+Domain: education
+Department: SCERT Andhra Pradesh (aligned to NCERT Class 10 Mathematics)
+Source: Teacher-prepared study notes aligned to NCERT Class 10 Mathematics, Chapter Quadratic Equations. Sample knowledge base for demonstration.
+Effective-Date: 2025-06-01
+---
+## Definition
+A quadratic equation in the variable x is an equation of the form ax^2 + bx + c = 0, where a, b and c are real numbers and a is not equal to 0.
+Example: 2x^2 - 3x + 1 = 0 is a quadratic equation with a = 2, b = -3 and c = 1.
+
+## Solving by factorisation
+Split the middle term so that the product of the two parts equals a times c. Example: x^2 - 5x + 6 = 0 can be written as (x - 2)(x - 3) = 0, so the roots are x = 2 and x = 3.
+
+## Quadratic formula
+The roots of ax^2 + bx + c = 0 are given by x = (-b + sqrt(b^2 - 4ac)) / 2a and x = (-b - sqrt(b^2 - 4ac)) / 2a, provided b^2 - 4ac is greater than or equal to 0. This is also called Sridharacharya's formula.
+
+## Discriminant and nature of roots
+The value D = b^2 - 4ac is called the discriminant.
+If D > 0, the equation has two distinct real roots.
+If D = 0, the equation has two equal real roots, each equal to -b/2a.
+If D < 0, the equation has no real roots.
+
+## Worked example
+Find the nature of roots of 2x^2 - 4x + 3 = 0. Here a = 2, b = -4, c = 3. D = 16 - 24 = -8, which is less than 0, so there are no real roots.
+
+## Word problem
+The product of two consecutive positive integers is 306. Let the integers be x and x + 1. Then x(x + 1) = 306, so x^2 + x - 306 = 0, which factorises as (x + 18)(x - 17) = 0. Since x is positive, x = 17 and the integers are 17 and 18.

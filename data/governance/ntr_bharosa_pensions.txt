@@ -1,0 +1,36 @@
+Title: NTR Bharosa Social Security Pensions - Citizen Guide
+Domain: governance
+Department: Department of Rural Development / SERP, Government of Andhra Pradesh
+Source: Compiled from public GoAP announcements and district portals (eg. eluru.ap.gov.in). Sample knowledge base for demonstration.
+Effective-Date: 2024-07-01
+---
+## Overview
+NTR Bharosa is the social security pension scheme of Andhra Pradesh. It replaced the earlier YSR Pension Kanuka scheme in June-July 2024. Pensions are paid every month, generally between the 1st and the 4th of the month, and are delivered at the doorstep by Village/Ward Secretariat staff or credited to the Aadhaar-linked bank account. More than 60 lakh beneficiaries are covered across all districts.
+
+## Pension amounts
+Old age pension for persons aged 60 years and above: Rs 4,000 per month.
+Widow pension: Rs 4,000 per month.
+Single women, weavers, toddy tappers, fishermen, traditional cobblers, transgender persons and artists: Rs 4,000 per month.
+Persons with disability (40 percent or more, with SADAREM certificate): Rs 6,000 per month.
+Fully disabled, bed-ridden persons and persons with severe illness such as paralysis or muscular dystrophy: Rs 15,000 per month.
+Patients with chronic kidney disease on dialysis, thalassemia and similar listed illnesses: Rs 10,000 per month.
+
+## Eligibility
+The applicant must be a resident of Andhra Pradesh and belong to a household that passes the six-step validation of the welfare department (see Common Eligibility Criteria document).
+Old age pension requires age of 60 years or above. For weavers the minimum age is 50 years, for toddy tappers 50 years and for fishermen 50 years.
+Widow pension requires age of 18 years or above and a death certificate of the spouse.
+Disability pension requires a SADAREM certificate showing 40 percent or more disability. There is no age limit for disability pension.
+Only one pension is ordinarily allowed per household, except for disability and severe-illness pensions.
+
+## Documents required
+Aadhaar card, rice card (household card), bank passbook linked to Aadhaar, age proof (Aadhaar or school certificate), and category proof: death certificate of spouse for widows, SADAREM certificate for persons with disability, and a medical certificate from a government hospital for severe-illness pensions.
+
+## How to apply
+Step 1: Visit the nearest Village Secretariat or Ward Secretariat with the documents.
+Step 2: The Welfare and Education Assistant or Ward Welfare Secretary registers the application on the portal.
+Step 3: Field verification is done and the application passes six-step validation.
+Step 4: The application is approved by the MPDO (rural) or Municipal Commissioner (urban).
+Step 5: Pension is released from the following month, delivered at the doorstep or to the bank account.
+
+## Grievances
+Complaints about non-receipt of pension can be raised at the Village/Ward Secretariat, through the Public Grievance Redressal System (PGRS, also called Meekosam), or through the Mana Mitra WhatsApp governance service.

@@ -1,0 +1,29 @@
+Title: Annadata Sukhibhava - Investment Support to Farmers (with PM-KISAN)
+Domain: governance
+Department: Department of Agriculture, Government of Andhra Pradesh
+Source: Compiled from AP Budget 2025-26 speech and public announcements. Sample knowledge base for demonstration.
+Effective-Date: 2025-08-02
+---
+## Overview
+Annadata Sukhibhava is a Super Six scheme providing investment support of Rs 20,000 per year to every eligible farmer family in Andhra Pradesh. It is implemented together with the central PM-KISAN scheme.
+
+## Benefit amount
+Total support: Rs 20,000 per year per farmer family.
+Of this, Rs 6,000 comes from PM-KISAN (Government of India) and Rs 14,000 from the State Government.
+The amount is released in three instalments in line with PM-KISAN instalments, credited to the Aadhaar-seeded bank account.
+Tenant farmers holding a valid Crop Cultivator Rights Card (CCRC) receive the full Rs 20,000 from the State, since they are not covered by PM-KISAN.
+
+## Eligibility
+Land-owning farmer families with cultivable land recorded in webland records, and tenant farmers with a valid CCRC card.
+Forest land (RoFR) cultivators belonging to Scheduled Tribes are eligible.
+Excluded: income tax payees, serving or retired government employees (except Class IV), constitutional post holders, and professionals such as doctors, engineers and lawyers registered with professional bodies.
+Mandatory e-KYC must be completed at the Rythu Seva Kendram (RSK).
+
+## How to apply
+Step 1: Visit the Rythu Seva Kendram (RSK) in your village.
+Step 2: Complete e-KYC using Aadhaar and verify land details in the webland record.
+Step 3: Tenant farmers apply for a CCRC card at the Village Secretariat.
+Step 4: Eligible lists are displayed at the RSK for social audit. Objections can be raised during the display period.
+
+## Helpline
+Farmers can contact the Rythu Seva Kendram staff (Village Agriculture Assistant) or the Agriculture Department toll-free helpline for status and grievances.

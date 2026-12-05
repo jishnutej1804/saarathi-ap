@@ -1,0 +1,40 @@
+{
+  "n_questions": 40,
+  "embedder": "tfidf-fallback",
+  "engine": "Extractive (no LLM, offline)",
+  "retrieval_table": [
+    {
+      "Retriever": "Dense only",
+      "Hit@1": 0.909,
+      "Hit@3": 1.0,
+      "MRR": 0.955
+    },
+    {
+      "Retriever": "BM25 only",
+      "Hit@1": 0.939,
+      "Hit@3": 1.0,
+      "MRR": 0.97
+    },
+    {
+      "Retriever": "Hybrid (RRF)",
+      "Hit@1": 0.879,
+      "Hit@3": 0.939,
+      "MRR": 0.919
+    },
+    {
+      "Retriever": "Hybrid + Telugu glossary",
+      "Hit@1": 0.939,
+      "Hit@3": 1.0,
+      "MRR": 0.97
+    }
+  ],
+  "answer_metrics": {
+    "Key-fact recall": "91%",
+    "Grounded sentences": "100%",
+    "Numeric fidelity": "100%",
+    "Domain routing": "94%",
+    "Out-of-scope abstention": "100%",
+    "False abstention": "0%",
+    "Latency p50/p95 (ms)": "14/16"
+  }
+}

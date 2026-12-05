@@ -1,0 +1,26 @@
+Title: First Aid for Heat Stroke, Snake Bite and Pesticide Poisoning
+Domain: healthcare
+Department: AP State Disaster Management Authority and Health Department (based on NDMA and MoHFW guidelines)
+Source: Adapted from public NDMA heat action and MoHFW snakebite guidelines. Sample knowledge base for demonstration.
+Effective-Date: 2024-03-15
+---
+## Heat stroke
+Andhra Pradesh experiences severe heat waves from March to June, especially in coastal and Rayalaseema districts.
+Signs of heat stroke: very high body temperature, hot dry skin, confusion, fainting, fast pulse and headache.
+First aid: move the person to a cool, shaded place; loosen clothes; sponge with cool water; fan the body; give ORS or water if the person is conscious; call 108 immediately.
+Prevention: avoid going out between 12 noon and 3 pm, drink water frequently even if not thirsty, wear light cotton clothes, and cover the head.
+
+## Snake bite
+Do: keep the person calm and still; remove rings and tight items; immobilise the bitten limb at heart level; take the person to the nearest hospital with anti-snake venom (ASV) immediately. Call 108.
+Do not: cut the wound, suck the venom, apply a tight tourniquet, apply ice, or give alcohol. Do not waste time on traditional healers.
+Anti-snake venom is available free at PHCs, CHCs and government hospitals.
+
+## Pesticide poisoning
+Pesticide poisoning (organophosphates) is a major emergency in agricultural districts.
+Signs: excessive sweating and salivation, vomiting, small pupils, muscle twitching, breathing difficulty and unconsciousness.
+First aid: remove contaminated clothes, wash the skin with soap and water, keep the person lying on the side if drowsy, and rush to hospital with the pesticide container. Call 108.
+Do not induce vomiting.
+Farmers should wear gloves, masks and full-sleeve clothes while spraying, and never store pesticides in the house or near food.
+
+## Mental health support
+If someone is thinking about suicide or self-harm, stay with them and seek help. Tele-MANAS, the free national mental health helpline, is available 24x7 at 14416 or 1-800-891-4416.

@@ -1,0 +1,25 @@
+Title: Talliki Vandanam - Financial Assistance to Mothers of School-going Children
+Domain: governance
+Department: School Education Department, Government of Andhra Pradesh
+Source: Compiled from public GoAP guidelines and press coverage (June 2025). Sample knowledge base for demonstration.
+Effective-Date: 2025-06-12
+---
+## Overview
+Talliki Vandanam (meaning "salutations to the mother") is one of the Super Six welfare schemes of the Government of Andhra Pradesh. It replaced the earlier Amma Vodi scheme. The scheme provides Rs 15,000 per year for every school-going child in an eligible household, credited to the bank account of the mother. Irrespective of the number of children in a household, every child studying from Class 1 to Intermediate (Class 12) is covered.
+
+## Benefit amount
+Rs 15,000 per child per academic year. Of this, Rs 13,000 is credited directly to the mother's account and Rs 2,000 is set apart for school maintenance and toilet maintenance funds.
+There is no limit on the number of children per household. A mother with three school-going children receives benefit for all three children.
+
+## Eligibility
+The child must be studying in Class 1 to Class 12 (Intermediate) in a government, aided or recognised private school or junior college in Andhra Pradesh.
+The child must maintain a minimum attendance of 75 percent in the academic year.
+The household must pass the six-step validation (income limit of Rs 10,000 per month in rural areas and Rs 12,000 per month in urban areas, land, electricity, vehicle and tax criteria).
+If the mother is not alive, the benefit is given to the father or legal guardian.
+Households where any member is a government employee or an income tax payee are not eligible. Sanitation workers are exempted from these exclusions.
+
+## Documents required
+Aadhaar of mother and child, rice card, bank account of the mother linked with Aadhaar and NPCI, student's school details (UDISE code of school and student ID).
+
+## How to apply and check status
+Eligible lists are prepared using school data and displayed at Village and Ward Secretariats. Families whose names are missing can file a grievance at the Secretariat within the notified window. Status can be checked on the official GSWS portal or through the Mana Mitra WhatsApp service by entering the Aadhaar number.
